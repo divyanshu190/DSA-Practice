@@ -16,6 +16,7 @@ My journey of solving DSA problem
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divyanshu190/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/divyanshu190/DSA-Practice/tree/master/0875-koko-eating-bananas) |
+| [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/divyanshu190/DSA-Practice/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/divyanshu190/DSA-Practice/tree/master/1899-merge-triplets-to-form-target-triplet) |
@@ -39,6 +40,7 @@ My journey of solving DSA problem
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
+| [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -48,6 +50,7 @@ My journey of solving DSA problem
 | [0003-longest-substring-without-repeating-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0058-length-of-last-word](https://github.com/divyanshu190/DSA-Practice/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
+| [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/divyanshu190/DSA-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Sorting
