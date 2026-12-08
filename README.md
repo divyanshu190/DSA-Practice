@@ -55,6 +55,7 @@ My journey of solving DSA problem
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/divyanshu190/DSA-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3863-minimum-operations-to-sort-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sorting
 |  |
 | ------- |
