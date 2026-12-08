@@ -32,6 +32,7 @@ My journey of solving DSA problem
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3523-make-array-non-decreasing](https://github.com/divyanshu190/DSA-Practice/tree/master/3523-make-array-non-decreasing) |
+| [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## Hash Table
 |  |
@@ -47,6 +48,7 @@ My journey of solving DSA problem
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## String
 |  |
