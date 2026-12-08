@@ -32,6 +32,7 @@ My journey of solving DSA problem
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3523-make-array-non-decreasing](https://github.com/divyanshu190/DSA-Practice/tree/master/3523-make-array-non-decreasing) |
+| [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@ My journey of solving DSA problem
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## String
 |  |
 | ------- |
@@ -91,6 +93,7 @@ My journey of solving DSA problem
 | [0268-missing-number](https://github.com/divyanshu190/DSA-Practice/tree/master/0268-missing-number) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
+| [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## Greedy
 |  |
 | ------- |
