@@ -19,6 +19,7 @@ My journey of solving DSA problem
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/divyanshu190/DSA-Practice/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/divyanshu190/DSA-Practice/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/divyanshu190/DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -46,6 +47,7 @@ My journey of solving DSA problem
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
@@ -211,6 +213,7 @@ My journey of solving DSA problem
 | ------- |
 | [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 ## Binary Tree
 |  |
 | ------- |
