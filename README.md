@@ -201,4 +201,16 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [3523-make-array-non-decreasing](https://github.com/divyanshu190/DSA-Practice/tree/master/3523-make-array-non-decreasing) |
+## Tree
+|  |
+| ------- |
+| [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
+## Depth-First Search
+|  |
+| ------- |
+| [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 <!---LeetCode Topics End-->
