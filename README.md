@@ -94,6 +94,7 @@ My journey of solving DSA problem
 | ------- |
 | [0268-missing-number](https://github.com/divyanshu190/DSA-Practice/tree/master/0268-missing-number) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
+| [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/divyanshu190/DSA-Practice/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## Greedy
