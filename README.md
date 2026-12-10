@@ -14,6 +14,7 @@ My journey of solving DSA problem
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0413-arithmetic-slices](https://github.com/divyanshu190/DSA-Practice/tree/master/0413-arithmetic-slices) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
+| [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divyanshu190/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/divyanshu190/DSA-Practice/tree/master/0875-koko-eating-bananas) |
@@ -252,4 +253,17 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [0413-arithmetic-slices](https://github.com/divyanshu190/DSA-Practice/tree/master/0413-arithmetic-slices) |
+| [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
