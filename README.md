@@ -16,6 +16,7 @@ My journey of solving DSA problem
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divyanshu190/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/divyanshu190/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
@@ -96,6 +97,7 @@ My journey of solving DSA problem
 | [0268-missing-number](https://github.com/divyanshu190/DSA-Practice/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divyanshu190/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/divyanshu190/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -149,6 +151,7 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/divyanshu190/DSA-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [2233-maximum-product-after-k-increments](https://github.com/divyanshu190/DSA-Practice/tree/master/2233-maximum-product-after-k-increments) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Simulation
@@ -224,6 +227,7 @@ My journey of solving DSA problem
 ## Depth-First Search
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
@@ -237,12 +241,14 @@ My journey of solving DSA problem
 ## Breadth-First Search
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 ## Matrix
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 ## Strongly Connected Component
 |  |
@@ -282,4 +288,16 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
+## Union-Find
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
