@@ -30,6 +30,7 @@ My journey of solving DSA problem
 | [2089-find-target-indices-after-sorting-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2233-maximum-product-after-k-increments](https://github.com/divyanshu190/DSA-Practice/tree/master/2233-maximum-product-after-k-increments) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -153,6 +154,7 @@ My journey of solving DSA problem
 | [0347-top-k-frequent-elements](https://github.com/divyanshu190/DSA-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [2233-maximum-product-after-k-increments](https://github.com/divyanshu190/DSA-Practice/tree/master/2233-maximum-product-after-k-increments) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Simulation
 |  |
@@ -245,11 +247,13 @@ My journey of solving DSA problem
 | [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Matrix
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Strongly Connected Component
 |  |
 | ------- |
@@ -262,6 +266,7 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Geometry
 |  |
 | ------- |
@@ -300,4 +305,13 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+## Shortest Path
+|  |
+| ------- |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+## 0-1 BFS
+|  |
+| ------- |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 <!---LeetCode Topics End-->
