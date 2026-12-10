@@ -21,6 +21,7 @@ My journey of solving DSA problem
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/divyanshu190/DSA-Practice/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/divyanshu190/DSA-Practice/tree/master/1899-merge-triplets-to-form-target-triplet) |
@@ -97,6 +98,7 @@ My journey of solving DSA problem
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divyanshu190/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/divyanshu190/DSA-Practice/tree/master/0875-koko-eating-bananas) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -168,6 +170,7 @@ My journey of solving DSA problem
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/divyanshu190/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Sliding Window
 |  |
@@ -192,6 +195,7 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/divyanshu190/DSA-Practice/tree/master/0234-palindrome-linked-list) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [3523-make-array-non-decreasing](https://github.com/divyanshu190/DSA-Practice/tree/master/3523-make-array-non-decreasing) |
 ## Recursion
 |  |
@@ -210,6 +214,7 @@ My journey of solving DSA problem
 ## Monotonic Stack
 |  |
 | ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [3523-make-array-non-decreasing](https://github.com/divyanshu190/DSA-Practice/tree/master/3523-make-array-non-decreasing) |
 ## Tree
 |  |
