@@ -24,6 +24,7 @@ My journey of solving DSA problem
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/divyanshu190/DSA-Practice/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/divyanshu190/DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2233-maximum-product-after-k-increments](https://github.com/divyanshu190/DSA-Practice/tree/master/2233-maximum-product-after-k-increments) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -101,6 +102,7 @@ My journey of solving DSA problem
 | ------- |
 | [0268-missing-number](https://github.com/divyanshu190/DSA-Practice/tree/master/0268-missing-number) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
+| [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/divyanshu190/DSA-Practice/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -214,6 +216,7 @@ My journey of solving DSA problem
 | [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -222,6 +225,7 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+| [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 ## Matrix
 |  |
 | ------- |
@@ -234,4 +238,12 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+## Graph Theory
+|  |
+| ------- |
+| [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
+## Geometry
+|  |
+| ------- |
+| [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 <!---LeetCode Topics End-->
