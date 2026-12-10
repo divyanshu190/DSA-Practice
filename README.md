@@ -33,6 +33,7 @@ My journey of solving DSA problem
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/divyanshu190/DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/divyanshu190/DSA-Practice/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -105,6 +106,7 @@ My journey of solving DSA problem
 | [0268-missing-number](https://github.com/divyanshu190/DSA-Practice/tree/master/0268-missing-number) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/divyanshu190/DSA-Practice/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/divyanshu190/DSA-Practice/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -254,6 +256,7 @@ My journey of solving DSA problem
 | ------- |
 | [0413-arithmetic-slices](https://github.com/divyanshu190/DSA-Practice/tree/master/0413-arithmetic-slices) |
 | [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/divyanshu190/DSA-Practice/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 ## Backtracking
 |  |
 | ------- |
