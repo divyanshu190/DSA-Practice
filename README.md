@@ -219,10 +219,12 @@ My journey of solving DSA problem
 ## Tree
 |  |
 | ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
@@ -230,10 +232,12 @@ My journey of solving DSA problem
 ## Binary Tree
 |  |
 | ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0951-flip-equivalent-binary-trees](https://github.com/divyanshu190/DSA-Practice/tree/master/0951-flip-equivalent-binary-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 ## Matrix
@@ -274,4 +278,8 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/divyanshu190/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
