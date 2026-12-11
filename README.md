@@ -20,6 +20,7 @@ My journey of solving DSA problem
 | [0852-peak-index-in-a-mountain-array](https://github.com/divyanshu190/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/divyanshu190/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
+| [1537-get-the-maximum-score](https://github.com/divyanshu190/DSA-Practice/tree/master/1537-get-the-maximum-score) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/divyanshu190/DSA-Practice/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -118,6 +119,7 @@ My journey of solving DSA problem
 ## Greedy
 |  |
 | ------- |
+| [1537-get-the-maximum-score](https://github.com/divyanshu190/DSA-Practice/tree/master/1537-get-the-maximum-score) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/divyanshu190/DSA-Practice/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/divyanshu190/DSA-Practice/tree/master/1899-merge-triplets-to-form-target-triplet) |
@@ -175,6 +177,7 @@ My journey of solving DSA problem
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/divyanshu190/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [1537-get-the-maximum-score](https://github.com/divyanshu190/DSA-Practice/tree/master/1537-get-the-maximum-score) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/divyanshu190/DSA-Practice/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Sliding Window
@@ -276,6 +279,7 @@ My journey of solving DSA problem
 | ------- |
 | [0413-arithmetic-slices](https://github.com/divyanshu190/DSA-Practice/tree/master/0413-arithmetic-slices) |
 | [0494-target-sum](https://github.com/divyanshu190/DSA-Practice/tree/master/0494-target-sum) |
+| [1537-get-the-maximum-score](https://github.com/divyanshu190/DSA-Practice/tree/master/1537-get-the-maximum-score) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/divyanshu190/DSA-Practice/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 ## Backtracking
 |  |
