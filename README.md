@@ -31,6 +31,7 @@ My journey of solving DSA problem
 | [2089-find-target-indices-after-sorting-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2233-maximum-product-after-k-increments](https://github.com/divyanshu190/DSA-Practice/tree/master/2233-maximum-product-after-k-increments) |
+| [2249-count-lattice-points-inside-a-circle](https://github.com/divyanshu190/DSA-Practice/tree/master/2249-count-lattice-points-inside-a-circle) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -56,6 +57,7 @@ My journey of solving DSA problem
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [2249-count-lattice-points-inside-a-circle](https://github.com/divyanshu190/DSA-Practice/tree/master/2249-count-lattice-points-inside-a-circle) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
@@ -112,6 +114,7 @@ My journey of solving DSA problem
 | [0268-missing-number](https://github.com/divyanshu190/DSA-Practice/tree/master/0268-missing-number) |
 | [0447-number-of-boomerangs](https://github.com/divyanshu190/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
+| [2249-count-lattice-points-inside-a-circle](https://github.com/divyanshu190/DSA-Practice/tree/master/2249-count-lattice-points-inside-a-circle) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/divyanshu190/DSA-Practice/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/divyanshu190/DSA-Practice/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
@@ -131,6 +134,7 @@ My journey of solving DSA problem
 ## Enumeration
 |  |
 | ------- |
+| [2249-count-lattice-points-inside-a-circle](https://github.com/divyanshu190/DSA-Practice/tree/master/2249-count-lattice-points-inside-a-circle) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
 ## Ternary Search
 |  |
@@ -276,6 +280,7 @@ My journey of solving DSA problem
 |  |
 | ------- |
 | [2101-detonate-the-maximum-bombs](https://github.com/divyanshu190/DSA-Practice/tree/master/2101-detonate-the-maximum-bombs) |
+| [2249-count-lattice-points-inside-a-circle](https://github.com/divyanshu190/DSA-Practice/tree/master/2249-count-lattice-points-inside-a-circle) |
 ## Dynamic Programming
 |  |
 | ------- |
