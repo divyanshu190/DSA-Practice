@@ -35,6 +35,7 @@ My journey of solving DSA problem
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/divyanshu190/DSA-Practice/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/divyanshu190/DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
@@ -149,6 +150,7 @@ My journey of solving DSA problem
 ## Prefix Sum
 |  |
 | ------- |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/divyanshu190/DSA-Practice/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 ## Linked List
 |  |
@@ -266,6 +268,7 @@ My journey of solving DSA problem
 | [0778-swim-in-rising-water](https://github.com/divyanshu190/DSA-Practice/tree/master/0778-swim-in-rising-water) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/divyanshu190/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/divyanshu190/DSA-Practice/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/divyanshu190/DSA-Practice/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Strongly Connected Component
 |  |
