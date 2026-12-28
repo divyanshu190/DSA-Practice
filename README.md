@@ -64,6 +64,7 @@ My journey of solving DSA problem
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -77,6 +78,7 @@ My journey of solving DSA problem
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/divyanshu190/DSA-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sorting
@@ -96,6 +98,7 @@ My journey of solving DSA problem
 | ------- |
 | [0274-h-index](https://github.com/divyanshu190/DSA-Practice/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/divyanshu190/DSA-Practice/tree/master/0347-top-k-frequent-elements) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
 ## Binary Search
 |  |
