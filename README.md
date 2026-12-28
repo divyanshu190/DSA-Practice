@@ -48,6 +48,7 @@ My journey of solving DSA problem
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/divyanshu190/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -152,6 +153,7 @@ My journey of solving DSA problem
 | ------- |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/divyanshu190/DSA-Practice/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/divyanshu190/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
 |  |
 | ------- |
