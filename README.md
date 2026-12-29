@@ -48,6 +48,7 @@ My journey of solving DSA problem
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/divyanshu190/DSA-Practice/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/divyanshu190/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -70,6 +71,7 @@ My journey of solving DSA problem
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/divyanshu190/DSA-Practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/divyanshu190/DSA-Practice/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
 ## String
 |  |
@@ -82,6 +84,7 @@ My journey of solving DSA problem
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3295-report-spam-message](https://github.com/divyanshu190/DSA-Practice/tree/master/3295-report-spam-message) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
+| [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/divyanshu190/DSA-Practice/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sorting
@@ -145,6 +148,7 @@ My journey of solving DSA problem
 | ------- |
 | [2249-count-lattice-points-inside-a-circle](https://github.com/divyanshu190/DSA-Practice/tree/master/2249-count-lattice-points-inside-a-circle) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
+| [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/divyanshu190/DSA-Practice/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 ## Ternary Search
 |  |
 | ------- |
