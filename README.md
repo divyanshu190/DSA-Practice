@@ -42,6 +42,7 @@ My journey of solving DSA problem
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/divyanshu190/DSA-Practice/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3295-report-spam-message](https://github.com/divyanshu190/DSA-Practice/tree/master/3295-report-spam-message) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3523-make-array-non-decreasing](https://github.com/divyanshu190/DSA-Practice/tree/master/3523-make-array-non-decreasing) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/divyanshu190/DSA-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -64,6 +65,7 @@ My journey of solving DSA problem
 | [2295-replace-elements-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/divyanshu190/DSA-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/divyanshu190/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3295-report-spam-message](https://github.com/divyanshu190/DSA-Practice/tree/master/3295-report-spam-message) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/divyanshu190/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/divyanshu190/DSA-Practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
@@ -78,6 +80,7 @@ My journey of solving DSA problem
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/divyanshu190/DSA-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3295-report-spam-message](https://github.com/divyanshu190/DSA-Practice/tree/master/3295-report-spam-message) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3839-number-of-prefix-connected-groups](https://github.com/divyanshu190/DSA-Practice/tree/master/3839-number-of-prefix-connected-groups) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
