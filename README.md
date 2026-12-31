@@ -80,6 +80,7 @@ My journey of solving DSA problem
 | [0058-length-of-last-word](https://github.com/divyanshu190/DSA-Practice/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/divyanshu190/DSA-Practice/tree/master/0500-keyboard-row) |
 | [1002-find-common-characters](https://github.com/divyanshu190/DSA-Practice/tree/master/1002-find-common-characters) |
+| [1451-rearrange-words-in-a-sentence](https://github.com/divyanshu190/DSA-Practice/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/divyanshu190/DSA-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyanshu190/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3295-report-spam-message](https://github.com/divyanshu190/DSA-Practice/tree/master/3295-report-spam-message) |
@@ -94,6 +95,7 @@ My journey of solving DSA problem
 | [0274-h-index](https://github.com/divyanshu190/DSA-Practice/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/divyanshu190/DSA-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/divyanshu190/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [1451-rearrange-words-in-a-sentence](https://github.com/divyanshu190/DSA-Practice/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/divyanshu190/DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/divyanshu190/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/divyanshu190/DSA-Practice/tree/master/2300-successful-pairs-of-spells-and-potions) |
